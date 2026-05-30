@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #bdc3c7;
+    padding-bottom: 5px;
+}
+
+#workout-input {
+    width: 75%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#workout-add {
+    width: 22%;
+    padding: 10px;
+    font-size: 1rem;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 2%;
+}
+
+#workout-add:hover {
+    background-color: #2980b9;
+}
+
+ul {
+    list-style: none;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+#workout-list:empty::before {
+    content: "Keine offenen Übungen.";
+    color: #999;
+    font-style: italic;
+}
+
+#workout-list-done:empty::before {
+    content: "Noch nichts erledigt.";
+    color: #999;
+    font-style: italic;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.todo-item:last-child {
+    border-bottom: none;
+}
+
+.todo-item.is-complete {
+    background-color: #f9f9f9;
+}
+
+.todo-item.is-complete .todo-text {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.todo-toggle {
+    margin-right: 12px;
+    transform: scale(1.2);
+}
+
+.todo-text {
+    flex-grow: 1;
+    font-size: 1rem;
+}
+
+.todo-item button {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    border: 1px solid #ccc;
+    background-color: #f8f9fa;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.todo-item button:hover {
+    background-color: #e2e6ea;
+}
+
+.todo-delete {
+    color: #c0392b;
+    border-color: #d98880;
+    background-color: #fadbd8 !important;
+}
+
+.todo-delete:hover {
+    background-color: #f5b7b1 !important;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background-color: #eee !important;
+    color: #aaa !important;
+}
